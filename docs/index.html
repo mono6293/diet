@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>科学的に正しい大人の健康ダイエット | 理想の体を手に入れる</title>
+    <style>
+        /* --- 全体のリセットと共通設定 --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* スムーズにスクロールさせる設定 */
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px; /* ヘッダーに隠れないように調整 */
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.8;
+            color: #333333;
+            background-color: #fafafa;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .section {
+            padding: 80px 0;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 16px;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+
+        .bg-light {
+            background-color: #f8fafc;
+        }
+
+        /* --- ヘッダー --- */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            font-size: 24px;
+            color: #2ca58d;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #555555;
+            font-weight: bold;
+            font-size: 15px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #2ca58d;
+        }
+
+        /* --- メインビジュアル --- */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1200') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .hero-content h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2ca58d;
+            color: #ffffff;
+            padding: 14px 35px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #238471;
+            transform: translateY(-2px);
+        }
+
+        /* --- コンセプト（お悩み） --- */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.03);
+        }
+
+        .problem-card {
+            border-left: 5px solid #e74c3c;
+            font-weight: bold;
+            color: #c0392b;
+        }
+
+        .concept-lead {
+            text-align: center;
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #e8f8f5;
+            border-radius: 8px;
+            color: #16a085;
+        }
+
+        /* --- 各詳細コンテンツの共通スタイル --- */
+        .content-box {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+
+        .content-box h4 {
+            font-size: 22px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #2ca58d;
+            padding-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .content-box ul {
+            margin-left: 20px;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+
+        .content-box li {
+            margin-bottom: 10px;
+        }
+
+        .important-text {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+
+        /* --- 注意事項 --- */
+        .warning-section {
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            border-radius: 8px;
+            padding: 30px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+        .warning-section h5 {
+            color: #856404;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .warning-section p {
+            color: #856404;
+            font-size: 14px;
+        }
+
+        /* --- フッター --- */
+        footer {
+            background-color: #2c3e50;
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 0;
+            font-size: 14px;
+        }
+
+        /* --- レスポンシブ対応 (スマホ表示用) --- */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .nav-links li {
+                margin: 0 10px;
+            }
+            .hero-content h2 {
+                font-size: 26px;
+            }
+            .hero-content p {
+                font-size: 15px;
+            }
+            .content-box {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ヘッダーナビゲーション（クリックで各IDへ飛びます） -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Science Diet</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">コンセプト</a></li>
+                    <li><a href="#diet">食事管理</a></li>
+                    <li><a href="#exercise">効率的な運動</a></li>
+                    <li><a href="#habit">生活習慣</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- メインビジュアル -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>リバウンドなし！<br>科学的に正しい大人の健康ダイエット</h2>
+            <p>無理な我慢は不要。ロジカルに痩せる仕組みをマスターしましょう。</p>
+            <a href="#about" class="btn">まずはコンセプトを見る</a>
+        </div>
+    </section>
+
+    <!-- ① コンセプトセクション -->
+    <section id="about" class="section container">
+        <h3 class="section-title">コンセプト</h3>
+        <p class="section-subtitle">「また続かなかった…」と、自分を責めるのは今日で終わりにしませんか？</p>
+        
+        <div class="grid-3">
+            <div class="card problem-card">❌ 食事制限をしても長続きしない</div>
+            <div class="card problem-card">❌ 運動する時間がなかなか取れない</div>
+            <div class="card problem-card">❌ 痩せてもすぐにリバウンドする</div>
+        </div>
+        
+        <!-- 読みやすさ重視の追加スタイル -->
+        <style>
+            .concept-detail {
+                max-width: 750px;
+                margin: 40px auto 0 auto;
+                font-size: 16px;
+                line-height: 1.9;
+                color: #454545;
+            }
+            .lead-p {
+                font-size: 18px;
+                text-align: center;
+                margin-bottom: 40px;
+                font-weight: bold;
+                color: #2c3e50;
+            }
+            /* 統計データのバッジスタイル */
+            .stat-container {
+                display: flex;
+                gap: 20px;
+                margin-bottom: 40px;
+            }
+            .stat-box {
+                flex: 1;
+                background-color: #fff5f5;
+                border-radius: 12px;
+                padding: 20px;
+                text-align: center;
+                border: 1px solid #fecaca;
+            }
+            .stat-number {
+                font-size: 36px;
+                font-weight: bold;
+                color: #e63946;
+                display: block;
+                margin-bottom: 5px;
+            }
+            .stat-label {
+                font-weight: bold;
+                font-size: 16px;
+                color: #2c3e50;
+                display: block;
+                margin-bottom: 10px;
+            }
+            .stat-desc {
+                font-size: 14px;
+                color: #666666;
+                text-align: left;
+                line-height: 1.6;
+            }
+            /* 脳の罠セクション */
+            .brain-trap {
+                background-color: #f8fafc;
+                border-radius: 12px;
+                padding: 30px;
+                margin-bottom: 40px;
+                border-left: 6px solid #3b82f6;
+            }
+            .brain-trap h4 {
+                color: #1e3a8a;
+                font-size: 20px;
+                margin-bottom: 15px;
+            }
+            .brain-voice {
+                background-color: #ffffff;
+                border: 2px dashed #3b82f6;
+                padding: 15px;
+                margin: 20px 0;
+                border-radius: 8px;
+                font-weight: bold;
+                color: #1e3a8a;
+                text-align: center;
+                font-size: 18px;
+            }
+            /* 5%ルール */
+            .rule-box {
+                background-color: #f0fdf4;
+                border-radius: 12px;
+                padding: 30px;
+                margin-bottom: 40px;
+                border-left: 6px solid #2ca58d;
+                text-align: center;
+            }
+            .rule-box h4 {
+                color: #0f5132;
+                font-size: 20px;
+                margin-bottom: 15px;
+            }
+            .rule-badge {
+                display: inline-block;
+                background-color: #2ca58d;
+                color: #ffffff;
+                padding: 5px 15px;
+                border-radius: 4px;
+                font-weight: bold;
+                margin-bottom: 15px;
+            }
+            .rule-examples {
+                display: flex;
+                justify-content: center;
+                gap: 30px;
+                margin: 15px 0;
+                font-weight: bold;
+                font-size: 18px;
+                color: #0f5132;
+            }
+            /* メインのまとめ */
+            .final-message {
+                background: #e8f8f5;
+                padding: 35px;
+                border-radius: 12px;
+                text-align: center;
+                border: 1px solid #a3e4d7;
+            }
+            .final-message h4 {
+                color: #16a085;
+                font-size: 22px;
+                margin-bottom: 15px;
+            }
+
+            /* スマホ対応 */
+            @media (max-width: 768px) {
+                .stat-container {
+                    flex-direction: column;
+                }
+                .rule-examples {
+                    flex-direction: column;
+                    gap: 5px;
+                }
+            }
+        </style>
+
+        <!-- 詳細化したコンテンツエリア -->
+        <div class="concept-detail">
+            <p class="lead-p">
+                「明日から間食をやめる」「毎日30分走る」と決意したのに、3日後にはチョコを口に含んでいる……。<br>
+                そんな経験があっても、あなたが落ち込む必要は1ミリもありません。
+            </p>
+
+            <!-- 統計データの視覚化 -->
+            <div class="stat-container">
+                <div class="stat-box">
+                    <span class="stat-number">約 70 %</span>
+                    <span class="stat-label">❌ ダイエット挫折率</span>
+                    <p class="stat-desc">一人で行うダイエットのほとんどが3ヶ月以内に挫折。原因は「厳しすぎる目標設定」にあります。</p>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">約 90 %</span>
+                    <span class="stat-label">❌ 無理な減量のリバウンド率</span>
+                    <p class="stat-desc">急激な食事制限で一時的に痩せた人のうち、実に9割以上が3年以内に元の体重かそれ以上に戻っています。</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-bottom: 40px; font-weight: bold; color: #e63946;">
+                続かないのはあなたの根性がないからではなく、「やり方が厳しすぎるから」です。
+            </p>
+
+            <!-- リバウンドの理由 -->
+            <div class="brain-trap">
+                <h4>リバウンドの真犯人は、あなたの「脳」</h4>
+                <p>人間には、急激な変化を嫌い、元の状態を保とうとする強力な本能（ホメオスタシス）があります。食事の量をガラリと減らすと、脳は飢餓が起きたと大パニックを起こします。</p>
+                
+                <div class="brain-voice">
+                    「大変だ！飢え死にするぞ！生き残りモードを発動せよ！」
+                </div>
+                
+                <p>この命令により、体内では自動的に以下の現象が起こります。</p>
+                <p>💡 <strong>省エネ化：</strong> 基礎代謝を落とし、カロリーを消費しにくい体にする</p>
+                <p>💡 <strong>強制貯蓄：</strong> 食べたものを、すべて脂肪として蓄えようとする</p>
+                <p>💡 <span class="important-text">食欲の暴走：</span> 高カロリーなものを猛烈に食べさせようとする</p>
+                
+                <p style="margin-top: 15px; font-size: 15px; color: #555;">
+                    つまり、ドカ食いは生存本能として100%正しい反応です。根性論で勝てる相手ではありません。
+                </p>
+            </div>
+
+            <!-- 解決策 -->
+            <div class="rule-box">
+                <h4>脳を騙して、するりと痩せる「5%ルール」</h4>
+                <p>本能に邪魔されずに痩せる唯一の方法は、<strong>「脳のセンサーに気づかれないくらい、ちょっとずつ変える」</strong>ことです。</p>
+                
+                <div style="margin: 20px 0;">
+                    <span class="rule-badge">脳がパニックを起こさない限界のペース</span>
+                    <div class="rule-examples">
+                        <div>体重60kgの人 ➡️ <span class="important-text">月2.9kg</span> まで</div>
+                        <div>体重80kgの人 ➡️ <span class="important-text">月3.9kg</span> まで</div>
+                    </div>
+                </div>
+                <p style="font-size: 15px; color: #555;">これ以上のペースで急激に落とそうとするから、脳の逆襲（リバウンド）に遭うのです。</p>
+            </div>
+
+            <!-- サイトの宣言 -->
+            <div class="final-message">
+                <h4>当サイトの約束：頑張るのを、やめましょう</h4>
+                <p style="margin-bottom: 15px;">
+                    目指すのは、<strong>「頑張っている感覚がまったくないのに、3ヶ月後に気づいたら服が緩くなっていた」</strong>という状態です。
+                </p>
+                <p>
+                    めんどくさいカロリー計算も、息が切れる激しいランニングも不要です。「これなら、さすがの私でもできるわ」と思えるズボラ戦略をここからお伝えしていきます。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ② 食事管理セクション -->
+    <section id="diet" class="section bg-light">
+        <div class="container">
+            <h3 class="section-title">食事管理</h3>
+            <p class="section-subtitle">自炊不要・カロリー計算も禁止！脳にバレずに脂肪を落とす「3つのズボラルール」</p>
+            
+            <!-- 食事管理専用の追加スタイル -->
+            <style>
+                .diet-container {
+                    max-width: 850px;
+                    margin: 0 auto;
+                }
+                /* 3つの基本ルール */
+                .diet-rule-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                    gap: 20px;
+                    margin-bottom: 50px;
+                }
+                .diet-rule-card {
+                    background: #ffffff;
+                    border-radius: 12px;
+                    padding: 25px;
+                    border-top: 5px solid #2ca58d;
+                    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+                }
+                .diet-rule-card h4 {
+                    font-size: 18px;
+                    color: #2c3e50;
+                    margin-bottom: 12px;
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                }
+                .diet-rule-card ul {
+                    list-style: none;
+                    margin-left: 0;
+                    padding-left: 0;
+                    font-size: 14px;
+                    color: #555;
+                    margin-top: 10px;
+                }
+                .diet-rule-card li {
+                    margin-bottom: 5px;
+                    position: relative;
+                    padding-left: 15px;
+                }
+                .diet-rule-card li::before {
+                    content: "👉";
+                    position: absolute;
+                    left: 0;
+                }
+
+                /* パターン別ライフスタイル */
+                .lifestyle-title {
+                    text-align: center;
+                    font-size: 22px;
+                    color: #2c3e50;
+                    margin-bottom: 30px;
+                    font-weight: bold;
+                }
+                .lifestyle-box {
+                    background: #ffffff;
+                    border-radius: 12px;
+                    padding: 30px;
+                    margin-bottom: 25px;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+                    border-left: 6px solid #e2e8f0;
+                }
+                .lifestyle-box.type-a { border-left-color: #ff9f43; }
+                .lifestyle-box.type-b { border-left-color: #10ac84; }
+                .lifestyle-box.type-c { border-left-color: #5f27cd; }
+
+                .lifestyle-header {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    margin-bottom: 15px;
+                }
+                .lifestyle-tag {
+                    color: #fff;
+                    padding: 3px 10px;
+                    border-radius: 4px;
+                    font-size: 12px;
+                    font-weight: bold;
+                }
+                .type-a .lifestyle-tag { background-color: #ff9f43; }
+                .type-b .lifestyle-tag { background-color: #10ac84; }
+                .type-c .lifestyle-tag { background-color: #5f27cd; }
+
+                .lifestyle-header h4 {
+                    font-size: 19px;
+                    color: #2c3e50;
+                }
+                .combo-card {
+                    background: #f8fafc;
+                    border: 1px solid #e2e8f0;
+                    border-radius: 8px;
+                    padding: 15px 20px;
+                    margin: 15px 0;
+                }
+                .combo-card p {
+                    font-weight: bold;
+                    color: #2c3e50;
+                    margin-bottom: 5px;
+                    font-size: 15px;
+                }
+                .combo-list {
+                    margin-left: 20px !important;
+                    font-size: 15px;
+                }
+                .zb-point {
+                    font-size: 14px;
+                    background: #fff9db;
+                    padding: 10px 15px;
+                    border-radius: 6px;
+                    border-left: 3px solid #fab005;
+                    color: #665200;
+                }
+            </style>
+
+            <div class="diet-container">
+                <!-- 3つの基本ルール -->
+                <div class="diet-rule-grid">
+                    <div class="diet-rule-card">
+                        <h4>基本 1 <span>🌾</span></h4>
+                        <p><strong>主食は抜かない。<br>「茶色」に変えるだけ</strong></p>
+                        <ul>
+                            <li>白米 ➡️ 玄米・もち麦ご飯</li>
+                            <li>食パン ➡️ 全粒粉・ブランパン</li>
+                            <li>うどん ➡️ そば</li>
+                        </ul>
+                    </div>
+                    <div class="diet-rule-card">
+                        <h4>基本 2 <span>🥩</span></h4>
+                        <p><strong>計算は一切不要！<br>「手のひら」サイズのタンパク質</strong></p>
+                        <ul>
+                            <li>お肉・お魚・卵・大豆製品が対象</li>
+                            <li>毎食、自分の手のひら1枚分を食べる</li>
+                            <li>脳に「栄養はあるよ」と伝えるシグナル</li>
+                        </ul>
+                    </div>
+                    <div class="diet-rule-card">
+                        <h4>基本 3 <span>🔄</span></h4>
+                        <p><strong>食べる順番は<br>「ご飯を最後」にするだけ</strong></p>
+                        <ul>
+                            <li>おかず（野菜や肉）を先に食べる</li>
+                            <li>大好きな白米や麺類は一番最後</li>
+                            <li>これだけで脂肪の吸収率がガクンと低下</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="lifestyle-title">💡 あなたの生活スタイルはどれ？ズボラ実践例</h3>
+
+                <!-- パターンA -->
+                <div class="lifestyle-box type-a">
+                    <div class="lifestyle-header">
+                        <span class="lifestyle-tag">パターン A</span>
+                        <h4>🛒 コンビニ・スーパー惣菜中心派</h4>
+                    </div>
+                    <p>「基本は仕事帰りに買ってきて家で食べる」という方は、選ぶ商品をちょっと変えるだけで激変します。</p>
+                    <div class="combo-card">
+                        <p>👍 神の組み合わせ例</p>
+                        <ul class="combo-list">
+                            <li>もち麦入りおにぎり（茶色い炭水化物）</li>
+                            <li>サラダチキン、または大豆のサラダ（手のひらタンパク質）</li>
+                            <li>めかぶ、またはフリーズドライのみそ汁（ベジタブルファースト）</li>
+                        </ul>
+                    </div>
+                    <div class="zb-point">
+                        <strong>ズボラPoint：</strong>レジに並ぶ前に、カゴの中のおにぎりが「白米」から「茶色（もち麦や大麦）」になっているかチェックするだけです。
+                    </div>
+                </div>
+
+                <!-- パターンB -->
+                <div class="lifestyle-box type-b">
+                    <div class="lifestyle-header">
+                        <span class="lifestyle-tag">パターン B</span>
+                        <h4>🥢 定食屋・居酒屋・外食中心派</h4>
+                    </div>
+                    <p>「夜はいつも外食、または飲み会が多い」という方も、メニューの選び方次第でしっかり痩せられます。</p>
+                    <div class="combo-card">
+                        <p>👍 神の組み合わせ例</p>
+                        <ul class="combo-list">
+                            <li>定食屋なら：白米を「五穀米」に変更した焼き魚・生姜焼き定食</li>
+                            <li>居酒屋なら：とりあえず「枝豆・冷奴・焼き鳥（塩）」を頼んで最初に食べる</li>
+                        </ul>
+                    </div>
+                    <div class="zb-point">
+                        <strong>ズボラPoint：</strong>牛丼屋に行くなら「並盛に生卵と、サイドメニューのサラダか味噌汁をつける」だけで、すべての基本ルールをクリアできます。
+                    </div>
+                </div>
+
+                <!-- パターンC -->
+                <div class="lifestyle-box type-c">
+                    <div class="lifestyle-header">
+                        <span class="lifestyle-tag">パターン C</span>
+                        <h4>📦 レトルト・冷凍食品・カップ麺中心派</h4>
+                    </div>
+                    <p>「お湯を注ぐだけ、レンジでチンするだけが至高」という超ズボラ派向けの限界突破プランです。</p>
+                    <div class="combo-card">
+                        <p>👍 神の組み合わせ例</p>
+                        <ul class="combo-list">
+                            <li>パックご飯を「玄米パック」や「もち麦パック」に変える</li>
+                            <li>いつものカップ麺に「温泉卵」や「サバ缶（水煮）」をポイッと投入する</li>
+                            <li>冷凍の「ブロッコリー」をチンして最初に食べる</li>
+                        </ul>
+                    </div>
+                    <div class="zb-point">
+                        <strong>ズボラPoint：</strong>料理は一切不要。いつもの冷凍食品やカップ麺に「卵や缶詰をポンと乗せるだけ」で、劇的に痩せ体質メニューに変わります。
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ③ 効率的な運動セクション -->
+    <section id="exercise" class="section">
+        <div class="container">
+            <h3 class="section-title">効率的な運動</h3>
+            <p class="section-subtitle">ジム入会はちょっと待って！部屋から一歩も出ずに基礎代謝をハックする「ついで運動」戦略</p>
+            
+            <!-- 運動専用の追加スタイル -->
+            <style>
+                .exercise-container {
+                    max-width: 850px;
+                    margin: 0 auto;
+                }
+                /* 3つの基本ルール */
+                .exercise-rule-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                    gap: 20px;
+                    margin-bottom: 50px;
+                }
+                .exercise-rule-card {
+                    background: #ffffff;
+                    border-radius: 12px;
+                    padding: 25px;
+                    border-top: 5px solid #2ca58d;
+                    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+                }
+                .exercise-rule-card h4 {
+                    font-size: 18px;
+                    color: #2c3e50;
+                    margin-bottom: 12px;
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                }
+                .exercise-rule-card p strong {
+                    color: #e63946;
+                }
+
+                /* メニューのスタイル */
+                .menu-title {
+                    text-align: center;
+                    font-size: 22px;
+                    color: #2c3e50;
+                    margin-bottom: 30px;
+                    font-weight: bold;
+                }
+                .menu-box {
+                    background: #ffffff;
+                    border-radius: 12px;
+                    padding: 30px;
+                    margin-bottom: 25px;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+                    border: 1px solid #e2e8f0;
+                }
+                .menu-header {
+                    display: flex;
+                    align-items: center;
+                    gap: 12px;
+                    margin-bottom: 15px;
+                }
+                .menu-number {
+                    background-color: #2ca58d;
+                    color: #ffffff;
+                    font-weight: bold;
+                    width: 28px;
+                    height: 28px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 14px;
+                }
+                .menu-header h4 {
+                    font-size: 19px;
+                    color: #2c3e50;
+                }
+                .action-card {
+                    background: #f1f5f9;
+                    border-radius: 8px;
+                    padding: 15px 20px;
+                    margin: 15px 0;
+                }
+                .action-card p {
+                    font-size: 16px;
+                    color: #334155;
+                    line-height: 1.6;
+                }
+                .effect-badge {
+                    display: inline-block;
+                    background-color: #e2f0d9;
+                    color: #385723;
+                    padding: 2px 8px;
+                    border-radius: 4px;
+                    font-size: 13px;
+                    font-weight: bold;
+                    margin-bottom: 8px;
+                }
+            </style>
+
+            <div class="exercise-container">
+                <!-- 3つの基本ルール -->
+                <div class="exercise-rule-grid">
+                    <div class="exercise-rule-card">
+                        <h4>ルール 1 <span>🍑</span></h4>
+                        <p><strong>お腹ではなく<br>「太ももとお尻」だけ狙う</strong></p>
+                        <p style="font-size: 14px; color: #666; margin-top: 10px;">
+                            お腹を凹ませるために腹筋をするのは非効率。体の中で最も大きな筋肉を刺激して、何もしなくても脂肪が燃える「アメ車体質」を作ります。
+                        </p>
+                    </div>
+                    <div class="exercise-rule-card">
+                        <h4>ルール 2 <span>⏱️</span></h4>
+                        <p><strong>時間は「30秒」で終了。<br>回数は数えない</strong></p>
+                        <p style="font-size: 14px; color: #666; margin-top: 10px;">
+                            「毎日15分」なんて目標は挫折の元。「お湯が沸くまで」「動画の広告が終わるまで」など、気が向いたときに30秒やれば合格です。
+                        </p>
+                    </div>
+                    <div class="exercise-rule-card">
+                        <h4>ルール 3 <span>🚶</span></h4>
+                        <p><strong>わざわざ運動しない。<br>「日常の動き」に寄生する</strong></p>
+                        <p style="font-size: 14px; color: #666; margin-top: 10px;">
+                            ランニングの時間を確保する必要はありません。生活のあちこちにある「移動」や「立ち上がり」をほんの少しだけバージョンアップさせます。
+                        </p>
+                    </div>
+                </div>
+
+                <h3 class="menu-title">🏃 今すぐその場でできる！究極のズボラ運動メニュー</h3>
+
+                <!-- メニュー1 -->
+                <div class="menu-box">
+                    <div class="menu-header">
+                        <span class="menu-number">1</span>
+                        <h4>🛋️ テレビを見ながら「15秒だけ」お尻を浮かせる</h4>
+                    </div>
+                    <div class="action-card">
+                        <p><strong>【やり方】</strong> イスに座って動画などを見ているとき、お尻をシートから「5センチ」だけ浮かせてキープします。プルプルしてきたら座ってOK！</p>
+                    </div>
+                    <span class="effect-badge">✨ ズボラ効果</span>
+                    <p style="font-size: 15px; color: #555;">
+                        これだけで太ももとお尻に強烈な刺激が入り、普通のスクワット数回分の負荷がかかります。ウエアに着替える必要すらありません。
+                    </p>
+                </div>
+
+                <!-- メニュー2 -->
+                <div class="menu-box">
+                    <div class="menu-header">
+                        <span class="menu-number">2</span>
+                        <h4>🧗 階段を見つけたら「3段だけ」上ってみる</h4>
+                    </div>
+                    <div class="action-card">
+                        <p><strong>【やり方】</strong> 駅やオフィスでエスカレーターと階段が並んでいたら、最初の3段だけ階段を使って、あとはエスカレーターに乗り換えても構いません。</p>
+                    </div>
+                    <span class="effect-badge">✨ ズボラ効果</span>
+                    <p style="font-size: 15px; color: #555;">
+                        人間は「最初の一歩」に一番エネルギーを使います。「3段だけ」と脳を騙して足を動かすことで、下半身の大きな筋肉が一瞬で目覚めます。
+                    </p>
+                </div>
+
+                <!-- メニュー3 -->
+                <div class="menu-box">
+                    <div class="menu-header">
+                        <span class="menu-number">3</span>
+                        <h4>🪥 歯磨きをしながら「かかと」を上下させる</h4>
+                    </div>
+                    <div class="action-card">
+                        <p><strong>【やり方】</strong> 毎日の歯磨きをしている約2〜3分間、かかとを浮かせたり下ろしたりして、ふくらはぎを刺激します。</p>
+                    </div>
+                    <span class="effect-badge">✨ ズボラ効果</span>
+                    <p style="font-size: 15px; color: #555;">
+                        ふくらはぎは「第二の心臓」です。ここを動かすことで全身の血流が良くなり、むくみが取れるだけでなく、代謝のスイッチがガチッと入ります。
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ④ 生活習慣セクション -->
+    <section id="habit" class="section bg-light">
+        <div class="container">
+            <h3 class="section-title">生活習慣</h3>
+            <p class="section-subtitle">寝不足の体は「24時間、食べ放題の看板」を見ているのと同じ！？努力ゼロで食欲を自動コントロールする戦略</p>
+            
+            <!-- 生活習慣専用の追加スタイル -->
+            <style>
+                .habit-container {
+                    max-width: 850px;
+                    margin: 0 auto;
+                }
+                /* ホルモンアラートボックス */
+                .hormone-alert {
+                    background-color: #fff5f5;
+                    border: 1px solid #fecaca;
+                    border-radius: 12px;
+                    padding: 25px;
+                    margin-bottom: 40px;
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+                }
+                .hormone-icon {
+                    font-size: 40px;
+                }
+                .hormone-text h4 {
+                    color: #e63946;
+                    font-size: 18px;
+                    margin-bottom: 8px;
+                }
+                .hormone-text p {
+                    font-size: 14px;
+                    color: #555555;
+                    line-height: 1.6;
+                }
+
+                /* 習慣ルールのグリッド */
+                .habit-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+                    gap: 25px;
+                    margin-bottom: 20px;
+                }
+                .habit-card {
+                    background: #ffffff;
+                    border-radius: 12px;
+                    padding: 30px;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+                    border-top: 5px solid #2ca58d;
+                }
+                .habit-card h4 {
+                    font-size: 19px;
+                    color: #2c3e50;
+                    margin-bottom: 15px;
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                }
+                .habit-action {
+                    background: #f8fafc;
+                    border-radius: 8px;
+                    padding: 15px;
+                    margin: 15px 0;
+                    border-left: 4px solid #3b82f6;
+                }
+                .habit-action p {
+                    font-size: 15px;
+                    color: #334155;
+                }
+                .habit-card .zb-effect {
+                    font-size: 14px;
+                    color: #666666;
+                    line-height: 1.6;
+                }
+
+                /* スマホ対応 */
+                @media (max-width: 768px) {
+                    .hormone-alert {
+                        flex-direction: column;
+                        text-align: center;
+                    }
+                }
+            </style>
+
+            <div class="habit-container">
+                
+                <!-- 睡眠と脳の科学アラート -->
+                <div class="hormone-alert">
+                    <div class="hormone-icon">🚨</div>
+                    <div class="hormone-text">
+                        <h4>知っておくべき罠：寝不足は「食欲を暴走」させる</h4>
+                        <p>
+                            睡眠が足りないと、脳内では食欲を大暴走させるホルモン（グレリン）が激増し、満腹を感じるホルモン（レプチン）が激減します。寝不足のままダイエットをするのは、向かい風の中で全力疾走するようなもの。しっかり眠ることは、意志の強さに関係なく食欲を自動セーブする最大の裏ワザです。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ズボラ習慣メニュー -->
+                <div class="habit-grid">
+                    
+                    <!-- ルール1 -->
+                    <div class="habit-card">
+                        <h4><span>🛌</span> 1. スマホの充電器を1m遠ざける</h4>
+                        <div class="habit-action">
+                            <p><strong>【ズボラ行動】</strong> 今夜から、スマホの充電器をベッドから「1歩歩かないと届かない場所」に移してください。</p>
+                        </div>
+                        <p class="zb-effect">
+                            ベッドに入ってからの「ダラダラ・スマホ」のブルーライトは、睡眠ホルモンを破壊します。物理的に触れない仕組みを作るだけで睡眠の質が上がり、翌日の無駄な食欲が驚くほどスッと収まります。
+                        </p>
+                    </div>
+
+                    <!-- ルール2 -->
+                    <div class="habit-card">
+                        <h4><span>📊</span> 2. 体重計は「敷きっぱなし」にする</h4>
+                        <div class="habit-action">
+                            <p><strong>【ズボラ行動】</strong> 体重計を棚にしまうのをやめ、脱衣所やベッドの横に常に出しっぱなしにします。</p>
+                        </div>
+                        <p class="zb-effect">
+                            朝起きて、またはお風呂に入る前に「ただ上に乗るだけ」の環境を作ります。測るタイミングは「毎朝、トイレの後」が一番ブレなくておすすめです。
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- 体重の捉え方カード（フルサイズ） -->
+                <div class="habit-card" style="margin-top: 10px; border-top-color: #ff9f43;">
+                    <h4 style="color: #2c3e50;"><span>📉</span> 日々の「100gの増減」は完全に無視する</h4>
+                    <p style="margin-top: 10px;">
+                        ズボラダイエットの最大の敵は「昨日より200g増えた…」というストレスです。人間の体重は、水分量や便通、前日の塩分量だけで1〜2kgは簡単に前後します。増えていても脂肪が増えたわけではありません。
+                    </p>
+                    <div class="habit-action" style="border-left-color: #ff9f43; background-color: #fff9f5;">
+                        <p><strong>気楽に構えるコツ：</strong> 毎日の数値に一喜一憂するのは今すぐやめて、<strong>「先週の平均より、今週の平均が少しでも減っていれば大成功」</strong>というスタンスで計測を続けましょう。増えていたら「ただの水分だな」とスルーする力が大切です。</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 注意事項（信頼性・安全性の担保） -->
+    <section class="section container warning-section">
+        <h5>⚠️ 安全なダイエットのための注意事項</h5>
+        <p>短期間での過度な減量は健康を害するだけでなく、リバウンドの最大の原因となります。当サイトでは、厚生労働省の推奨する指標を参考に、1ヶ月に落とす体重は現在の体重の「5%以内」を上限とすることを推奨しています。持病のある方や体調に不安のある方は、必ず医師の指導に従ってください。</p>
+    </section>
+
+    <!-- フッター -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Science Diet. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
